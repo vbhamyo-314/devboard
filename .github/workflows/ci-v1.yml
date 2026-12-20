@@ -6,7 +6,7 @@ on:
 jobs:
     frontend-CI-V1:
     #Github Runner
-      runs-on: ububuntu-latest
+      runs-on: ubuntu-latest
       steps:
           - name: Checkout Code
             uses: actions/checkout@v7
